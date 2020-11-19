@@ -67,24 +67,31 @@
   }
   ```
 
-## Individual Symbol Mini Ticker Stream
-24hr rolling window mini-ticker statistics. These are NOT the statistics of the UTC day, but a 24hr rolling window for the previous 24hrs.
+## New Transactions Stream
+Returns the hash for all transactions that are processed by blockchain and are signed with a key that is available in the node.
 
-**Stream Name:** \<symbol\>@miniTicker
-
-**Update Speed:** 1000ms
+**Stream Name:** newTransactions
 
 **Payload:**
 ```javascript
   {
-    "e": "24hrMiniTicker",  // Event type
-    "E": 123456789,         // Event time
-    "s": "BNBBTC",          // Symbol
-    "c": "0.0025",          // Close price
-    "o": "0.0010",          // Open price
-    "h": "0.0025",          // High price
-    "l": "0.0010",          // Low price
-    "v": "10000",           // Total traded base asset volume
-    "q": "18"               // Total traded quote asset volume
+    "listings": [
+       {
+           "hash": "",
+           "from": "",
+           "to": "",
+           "amount": "",
+           "blockHash: "",
+           "type": "2",
+           "data": {
+               "method": "TOKEN_TRANSFER",
+               "payload": {
+                    "from": "",
+                    "to": "",
+                    "amount": "",
+               }
+           }
+       }
+    ]
   }
 ```

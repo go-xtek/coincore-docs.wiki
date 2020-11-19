@@ -10,8 +10,8 @@
   {
     "method": "SUBSCRIBE",
     "params": [
-      "btcusdt@aggTrade",
-      "btcusdt@depth"
+      "newTransactions",
+      "tokenWatchTransfer@008746f5dedc433ba8d7a6705498a9f8386b9576"
     ],
     "id": 1
   }

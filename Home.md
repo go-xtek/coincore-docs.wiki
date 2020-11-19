@@ -1,6 +1,4 @@
 ## Live Subscribing/Unsubscribing to streams
-
-* The following data can be sent through the websocket instance in order to subscribe/unsubscribe from streams. Examples can be seen below.
 * The `id` used in the JSON payloads is an unsigned INT used as an identifier to uniquely identify the messages going back and forth.
 * In the response, if the `result` received is `null` this means the request sent was a success for non-query requests (e.g. Subscribing/Unsubscribing).
 
@@ -93,5 +91,19 @@ Returns the hash for all transactions that are processed by blockchain and are s
            }
        }
     ]
+  }
+```
+
+## Token Watch Transfer Stream
+Returns the hash for all transactions that are processed by blockchain and are signed with a key that is available in the node.
+
+**Stream Name:** tokenWatchTransfer@tokenAddress
+
+**Payload:**
+```javascript
+  {
+    "from": "",
+    "to": "",
+    "amount: ""
   }
 ```

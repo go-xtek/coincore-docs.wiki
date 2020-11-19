@@ -25,17 +25,14 @@
   ```
 
 
-  ```
-
-
-
 ### Unsubscribe to a stream
 * Request
   ```javascript
   {
     "method": "UNSUBSCRIBE",
     "params": [
-      "btcusdt@depth"
+      "newTransactions",
+      "tokenWatchTransfer@008746f5dedc433ba8d7a6705498a9f8386b9576"
     ],
     "id": 312
   }
@@ -63,7 +60,8 @@
   ```javascript
   {
     "result": [
-      "btcusdt@aggTrade"
+      "newTransactions",
+      "tokenWatchTransfer@008746f5dedc433ba8d7a6705498a9f8386b9576"
     ],
     "id": 3
   }

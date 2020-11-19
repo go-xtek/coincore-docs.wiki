@@ -1,3 +1,7 @@
+# Web Socket Streams
+# General WSS information
+* The base endpoint is: **ws://34.87.65.238:44405**
+
 ## Live Subscribing/Unsubscribing to streams
 * The `id` used in the JSON payloads is an unsigned INT used as an identifier to uniquely identify the messages going back and forth.
 * In the response, if the `result` received is `null` this means the request sent was a success for non-query requests (e.g. Subscribing/Unsubscribing).

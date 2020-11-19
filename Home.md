@@ -15,4 +15,56 @@
     ],
     "id": 1
   }
+
+* Response
+  ```javascript
+  {
+    "result": null,
+    "id": 1
+  }
+  ```
+
+
+  ```
+
+
+
+### Unsubscribe to a stream
+* Request
+  ```javascript
+  {
+    "method": "UNSUBSCRIBE",
+    "params": [
+      "btcusdt@depth"
+    ],
+    "id": 312
+  }
+  ```
+
+* Response
+  ```javascript
+  {
+    "result": null,
+    "id": 312
+  }
+  ```
+
+
+### Listing Subscriptions
+* Request
+  ```javascript
+  {
+    "method": "LIST_SUBSCRIPTIONS",
+    "id": 3
+  }
+  ```
+
+* Response
+  ```javascript
+  {
+    "result": [
+      "btcusdt@aggTrade"
+    ],
+    "id": 3
+  }
   ```

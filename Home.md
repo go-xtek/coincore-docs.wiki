@@ -80,9 +80,9 @@ Returns the hash for all transactions that are processed by blockchain and are s
            "to": "",
            "amount": "",
            "blockHash: "",
-           "type": "2",
+           "type": "2", // 1: Normal, 2: Token
            "data": {
-               "method": "TOKEN_TRANSFER",
+               "method": "TRANSFER_TOKEN", // TRANSFER_TOKEN, INITIAL_TOKEN, MINT_TOKEN, BURN_TOKEN
                "payload": {
                     "from": "",
                     "to": "",

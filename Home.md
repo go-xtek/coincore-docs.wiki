@@ -77,8 +77,8 @@ Returns the hash for all transactions that are processed by blockchain and are s
 **Payload:**
 ```javascript
   {
-    "listings": [
-       {
+    "stream": "newTransactions"
+    "data": {
            "hash": "",
            "from": "",
            "to": "",
@@ -94,8 +94,7 @@ Returns the hash for all transactions that are processed by blockchain and are s
                     "amount": "",
                }
            }
-       }
-    ]
+     }
   }
 ```
 

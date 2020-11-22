@@ -85,6 +85,7 @@ Returns the hash for all transactions that are processed by blockchain and are s
            "amount": "",
            "blockHash: "",
            "type": "2", // 1: Normal, 2: Token
+           "status": "2" // 2: Success, 3: Failure
            "data": {
                "method": "TRANSFER_TOKEN", // TRANSFER_TOKEN, INITIAL_TOKEN, MINT_TOKEN, BURN_TOKEN
                "payload": {

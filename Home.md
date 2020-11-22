@@ -105,7 +105,8 @@ Returns the hash for all transactions that are processed by blockchain and are s
 
 **Payload:**
 ```javascript
-  {
+  "stream": "tokenWatchTransfer@tokenAddress",
+  "data": {
     "from": "",
     "to": "",
     "amount: ""
